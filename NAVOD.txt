@@ -1,0 +1,34 @@
+PAMÄŤ NÁRODA — mobilná appka (PWA) · Post Bellum SK
+====================================================
+
+Čo je v balíku
+--------------
+index.html      – celá aplikácia (vrátane hudby a textúr)
+manifest.json   – popis appky pre telefón (názov, ikonka, farby)
+sw.js           – service worker: appka funguje aj offline
+icons/          – ikonky s bodkovým logom
+
+Ako to dostať do telefónu (odporúčaný postup)
+---------------------------------------------
+1. Nahrajte celý obsah tohto priečinka na webhosting postbellum.sk,
+   napríklad do podpriečinka /appka (spraví správca webu cez FTP —
+   sú to len 4 súbory + ikonky, žiadna databáza ani inštalácia).
+2. Na telefóne otvorte https://www.postbellum.sk/appka
+3. iPhone (Safari): Zdieľať → „Pridať na plochu“
+   Android (Chrome): ponuka ⋮ → „Pridať na plochu“ / „Inštalovať aplikáciu“
+4. Na ploche pribudne ikonka Pamäť národa a appka sa otvára
+   na celú obrazovku ako normálna aplikácia — aj bez internetu.
+
+Rýchla skúška bez hostingu
+--------------------------
+Súbor index.html si môžete poslať do telefónu (AirDrop, mail)
+a otvoriť priamo — všetko funguje, len sa nedá „nainštalovať“
+na plochu s ikonkou (na to treba, aby bežala z webu cez https).
+
+Poznámka
+--------
+Ide o funkčný prototyp: obsah (príbehy, termíny, laureáti) je
+ilustračný a dopĺňa sa priamo v index.html. Pre ostrú prevádzku
+s registráciami, triednym režimom pre školy a platbami Kolégia
+bude potrebný vývoj backendu — tento balík slúži ako fungujúca
+predloha a demo pre partnerov či grantové žiadosti.

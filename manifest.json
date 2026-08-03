@@ -1,0 +1,17 @@
+{
+  "name": "Pamäť národa — Post Bellum SK",
+  "short_name": "Pamäť národa",
+  "description": "Príbehy 20. storočia, Hra pamäti, podujatia a Kolégium pamäti národa.",
+  "lang": "sk",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#43597A",
+  "theme_color": "#43597A",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
